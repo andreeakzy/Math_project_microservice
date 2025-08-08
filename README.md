@@ -1,4 +1,3 @@
-````markdown
 # Math Service
 
 This project is a Flask based microservice that provides three mathematical operations via a REST API:
