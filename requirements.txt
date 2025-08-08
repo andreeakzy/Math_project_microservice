@@ -1,0 +1,8 @@
+flask
+click
+pydantic
+sqlalchemy
+flask-caching
+prometheus_client
+uvicorn
+pika 
